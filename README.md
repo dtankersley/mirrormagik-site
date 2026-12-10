@@ -8,4 +8,4 @@ Static site, no build step. Deploy the repo root as-is (Netlify: publish directo
 
 Style: black #111111, cream #FAF7F2, red #B3121F; Bodoni Moda headings, Inter body (Google Fonts).
 
-Note: the quote forms on the Contact page don't send anywhere yet; they show a "preview only" note on submit.
+Quote forms use Netlify Forms (`corporate-quote`, `wedding-quote`) and redirect to `thanks.html`. Email alerts are set in Netlify: Site configuration > Notifications > Emails and webhooks > Form submission notifications.
